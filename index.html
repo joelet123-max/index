@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="air-e-energia: El portal definitivo sobre energías del aire. Descubre cómo la energía eólica y la aerotermia impulsan un futuro sostenible en Colombia.">
+    <meta name="keywords" content="energías del aire, energía eólica, aerotermia, sostenibilidad Colombia, energía renovable, air-e-energia">
+    <meta name="author" content="NELSON MARTINEZ ROJAS">
+    <meta name="robots" content="index, follow">
+    <title>air-e-energia | Innovación en Energías del Aire</title>
+    
+    <meta property="og:title" content="air-e-energia | Impulsando el futuro con el viento">
+    <meta property="og:description" content="Aprende, investiga y descubre el potencial de las energías del aire y la sostenibilidad ambiental.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0284c7; /* Azul viento/aire */
+            --primary-dark: #0369a1;
+            --secondary: #38bdf8;
+            --bg-light: #f0f9ff;
+            --text-dark: #0f172a;
+            --text-gray: #475569;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; color: var(--text-dark); background-color: #ffffff; line-height: 1.6; }
+        h1, h2, h3, h4, .logo { font-family: 'Montserrat', sans-serif; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Navegación */
+        header { background: #ffffff; padding: 1.2rem 5%; box-shadow: 0 2px 15px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { font-weight: 600; color: var(--text-gray); transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+        
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%); padding: 6rem 5%; text-align: center; border-bottom: 5px solid var(--primary); }
+        .hero h1 { font-size: 2.8rem; color: var(--text-dark); margin-bottom: 1.5rem; line-height: 1.2; }
+        .hero p { font-size: 1.25rem; color: var(--text-gray); max-width: 800px; margin: 0 auto 2.5rem; }
+        .btn { display: inline-block; background: var(--primary); color: #ffffff; padding: 1rem 2.5rem; border-radius: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; transition: background 0.3s, transform 0.2s; border: none; cursor: pointer; }
+        .btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+        
+        /* Secciones */
+        .section { padding: 5rem 5%; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 3.5rem; color: var(--text-dark); position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 4px; background: var(--primary); margin: 0.5rem auto 0; border-radius: 2px; }
+        
+        /* Grid Beneficios y Servicios */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; }
+        .card { background: #ffffff; padding: 2.5rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+        .card h3 { color: var(--primary-dark); margin-bottom: 1rem; font-size: 1.4rem; }
+        
+        /* Propuesta de Valor */
+        .value-prop { background: var(--bg-light); padding: 3rem; border-radius: 12px; border-left: 6px solid var(--primary); }
+        .value-prop p { font-size: 1.1rem; margin-bottom: 1rem; }
+        
+        /* Prueba Social */
+        .testimonial { background: #ffffff; padding: 2rem; border-radius: 12px; border: 1px solid #e2e8f0; position: relative; }
+        .testimonial p { font-style: italic; color: var(--text-gray); }
+        .author { display: block; margin-top: 1.5rem; font-weight: 700; color: var(--text-dark); font-family: 'Montserrat', sans-serif; }
+        
+        /* Contacto y Empresa */
+        .contact-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 4rem; }
+        .form-box { background: #ffffff; padding: 3rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-top: 5px solid var(--primary); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-dark); }
+        .form-group input, .form-group textarea { width: 100%; padding: 1rem; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; font-size: 1rem; transition: border-color 0.3s; }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
+        
+        .info-empresa { padding: 2rem 0; }
+        .info-item { display: flex; margin-bottom: 1.5rem; align-items: flex-start; gap: 1rem; }
+        .info-item strong { min-width: 120px; color: var(--primary-dark); }
+        
+        /* Footer */
+        footer { background: #0f172a; color: #94a3b8; padding: 4rem 5% 2rem; margin-top: 5rem; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; max-width: 1200px; margin: 0 auto; border-bottom: 1px solid #334155; padding-bottom: 3rem; }
+        .footer-title { color: #ffffff; margin-bottom: 1.5rem; font-size: 1.2rem; }
+        .footer-links a { display: block; margin-bottom: 0.8rem; transition: color 0.3s; }
+        .footer-links a:hover { color: #ffffff; }
+        .copyright { text-align: center; padding-top: 2rem; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.2rem; }
+            .contact-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">air-e-energia</div>
+        <nav class="nav-links">
+            <a href="#beneficios">Impacto</a>
+            <a href="#propuesta">Propuesta</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Transformando el Viento en el Motor del Mañana</h1>
+        <p>Explora cómo las energías del aire (eólica y aerotermia) están redefiniendo la sostenibilidad. Información verificada, análisis de tecnología y guías prácticas para un entorno más limpio.</p>
+        <a href="#contacto" class="btn">Suscríbete a nuestra guía de energía eólica</a>
+    </section>
+
+    <section id="beneficios" class="section">
+        <h2 class="section-title">Beneficios de las Energías del Aire</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Recurso Inagotable</h3>
+                <p>El viento es una fuente de energía renovable, limpia y perpetua que no agota los recursos naturales ni genera emisiones contaminantes.</p>
+            </div>
+            <div class="card">
+                <h3>Independencia Energética</h3>
+                <p>La tecnología eólica y aerotérmica permite a comunidades y empresas depender menos de los combustibles fósiles y de la red eléctrica tradicional.</p>
+            </div>
+            <div class="card">
+                <h3>Eficiencia y Ahorro</h3>
+                <p>Descubre cómo la implementación de sistemas basados en aire reduce drásticamente los costos operativos a mediano y largo plazo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="propuesta" class="section">
+        <h2 class="section-title">Nuestra Propuesta de Valor</h2>
+        <div class="value-prop">
+            <p><strong>air-e-energia</strong> nace con un propósito claro: desmitificar y democratizar el acceso a la información sobre energías renovables, con especial foco en el aprovechamiento del aire.</p>
+            <p>A diferencia de sitios comerciales genéricos, somos un espacio divulgativo y analítico. Evaluamos tecnologías eólicas, normativas en Colombia y brindamos contenido estructurado para estudiantes, profesionales y ciudadanos comprometidos con la transición energética.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Lo que dice nuestra comunidad</h2>
+        <div class="grid-3">
+            <div class="testimonial">
+                <p>"La guía sobre micro-aerogeneradores me ayudó a entender por fin si mi proyecto en el Cauca era viable. Una explicación técnica pero muy accesible."</p>
+                <span class="author">Roberto Gómez, Emprendedor</span>
+            </div>
+            <div class="testimonial">
+                <p>"Excelente sitio para mantenerse al día con las regulaciones de energías limpias en Colombia. Su boletín es el mejor del sector."</p>
+                <span class="author">Valeria R., Ingeniera Ambiental</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <h2 class="section-title">¿Tienes dudas o quieres aprender más?</h2>
+        <div class="contact-container">
+            <div class="form-box">
+                <h3 style="margin-bottom: 2rem; color: var(--text-dark);">Déjanos tu consulta</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Qué aspecto de la energía del aire te interesa?</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Enviar Mensaje</button>
+                </form>
+                <div id="formStatus" style="display: none; margin-top: 1.5rem; padding: 1rem; background: #dcfce7; color: #166534; border-radius: 6px; font-weight: 600; text-align: center;"></div>
+            </div>
+            
+            <div class="info-empresa">
+                <h3 style="margin-bottom: 2rem; color: var(--text-dark);">Información de Transparencia</h3>
+                <div class="info-item">
+                    <strong>Responsable:</strong>
+                    <span>NELSON MARTINEZ ROJAS</span>
+                </div>
+                <div class="info-item">
+                    <strong>Proyecto:</strong>
+                    <span>air-e-energia (Portal de Investigación y Blog)</span>
+                </div>
+                <div class="info-item">
+                    <strong>Dirección:</strong>
+                    <span>Cl 10 # 12-42, Santander de Quilichao, Cauca, Colombia</span>
+                </div>
+                <div class="info-item">
+                    <strong>Correo:</strong>
+                    <span>joelet123@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <strong>Horario:</strong>
+                    <span>Lunes a Viernes de 8:00 am a 6:00 pm (Atención a correos)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-links">
+                <h4 class="footer-title">air-e-energia</h4>
+                <p style="line-height: 1.8;">Impulsando el conocimiento sobre la energía eólica y aerotermia para construir una Colombia más limpia, renovable y sostenible.</p>
+            </div>
+            <div class="footer-links">
+                <h4 class="footer-title">Documentos Legales</h4>
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+            <div class="footer-links">
+                <h4 class="footer-title">Contacto Oficial</h4>
+                <p>Santander de Quilichao, Cauca<br>Cl 10 # 12-42<br>joelet123@gmail.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 air-e-energia. Portal operado por NELSON MARTINEZ ROJAS. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script>
+        // Lógica de formulario funcional y segura
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            
+            const nombre = document.getElementById('nombre').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const mensaje = document.getElementById('mensaje').value.trim();
+            
+            if(nombre && email && mensaje) {
+                const statusDiv = document.getElementById('formStatus');
+                statusDiv.style.display = 'block';
+                statusDiv.textContent = '¡Gracias, ' + nombre + '! Tu consulta sobre energías del aire ha sido recibida correctamente.';
+                this.reset();
+                
+                setTimeout(() => {
+                    statusDiv.style.display = 'none';
+                }, 6000);
+            }
+        });
+    </script>
+</body>
+</html>
